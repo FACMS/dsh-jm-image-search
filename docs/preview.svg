@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300">
+  <defs>
+    <mask id="preview-lens-cut" maskUnits="userSpaceOnUse" x="0" y="0" width="640" height="300">
+      <rect x="0" y="0" width="640" height="300" fill="#fff"/>
+      <circle cx="206" cy="168" r="21" fill="#000"/>
+    </mask>
+  </defs>
+  <rect x="32" y="32" width="576" height="236" rx="18" fill="#eef3fa"/>
+  <rect x="56" y="54" width="176" height="192" rx="14" fill="#ffffff" stroke="#cfdaea" stroke-width="2"/>
+  <g mask="url(#preview-lens-cut)">
+    <rect x="98" y="74" width="96" height="140" rx="6" fill="#f7faff" stroke="#b9c8dc" stroke-width="2"/>
+    <rect x="108" y="84" width="34" height="52" rx="3" fill="#cfddf0"/>
+    <rect x="150" y="84" width="34" height="52" rx="3" fill="#d9e6f6"/>
+    <rect x="108" y="144" width="34" height="60" rx="3" fill="#dbe7f7"/>
+    <rect x="150" y="144" width="34" height="60" rx="3" fill="#c8d9ee"/>
+    <circle cx="138" cy="110" r="9" fill="#eef4fc"/>
+    <path d="M118 196h14M162 98h12M162 160h12" fill="none" stroke="#eef4fc" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <circle cx="206" cy="168" r="21" fill="none" stroke="#1d3d6b" stroke-width="7"/>
+  <path d="M221 183l18 18" fill="none" stroke="#1d3d6b" stroke-width="8" stroke-linecap="round"/>
+  <path d="M262 150h34" fill="none" stroke="#8ea2bf" stroke-width="4" stroke-linecap="round"/>
+  <path d="M286 137l13 13-13 13" fill="none" stroke="#8ea2bf" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="326" y="54" width="262" height="192" rx="14" fill="#ffffff" stroke="#cfdaea" stroke-width="2"/>
+  <g>
+    <rect x="342" y="76" width="230" height="39" rx="8" fill="#f6f9fd" stroke="#dfe8f4" stroke-width="1.5"/>
+    <rect x="352" y="83" width="25" height="25" rx="5" fill="#c9dbf2"/>
+    <rect x="386" y="86" width="112" height="7" rx="3.5" fill="#b9c9dd"/>
+    <rect x="386" y="99" width="72" height="5.5" rx="2.7" fill="#d5e0ee"/>
+    <rect x="518" y="87" width="36" height="16" rx="8" fill="#dbe8f7"/>
+    <circle cx="526" cy="95" r="2.5" fill="#3f70b8"/>
+    <rect x="531" y="92.5" width="16" height="5" rx="2.5" fill="#9db7da"/>
+  </g>
+  <g>
+    <rect x="342" y="121" width="230" height="39" rx="8" fill="#f6f9fd" stroke="#dfe8f4" stroke-width="1.5"/>
+    <rect x="352" y="128" width="25" height="25" rx="5" fill="#d6e5f7"/>
+    <rect x="386" y="131" width="96" height="7" rx="3.5" fill="#b9c9dd"/>
+    <rect x="386" y="144" width="82" height="5.5" rx="2.7" fill="#d5e0ee"/>
+    <rect x="518" y="132" width="36" height="16" rx="8" fill="#dbe8f7"/>
+    <circle cx="526" cy="140" r="2.5" fill="#3f70b8"/>
+    <rect x="531" y="137.5" width="16" height="5" rx="2.5" fill="#9db7da"/>
+  </g>
+  <g>
+    <rect x="342" y="166" width="230" height="39" rx="8" fill="#f6f9fd" stroke="#dfe8f4" stroke-width="1.5"/>
+    <rect x="352" y="173" width="25" height="25" rx="5" fill="#cfe0f4"/>
+    <rect x="386" y="176" width="120" height="7" rx="3.5" fill="#b9c9dd"/>
+    <rect x="386" y="189" width="64" height="5.5" rx="2.7" fill="#d5e0ee"/>
+    <rect x="512" y="174" width="52" height="23" rx="11.5" fill="#3f70b8"/>
+    <path d="M538 180v10m-5-4l5 5 5-5" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <rect x="98" y="232" width="34" height="6" rx="3" fill="#dde7f4"/>
+</svg>

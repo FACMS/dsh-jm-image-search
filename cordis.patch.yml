@@ -1,0 +1,25 @@
+# Bundle patch for @local/dsh-jm-image-search.
+#
+# One row mounts both halves: the Host half registers the `jm_image_search` and
+# `jm_download_pdf` tools plus the `/jm-image-search/api` routes, and the Client
+# half adds the "JM 以图搜本" entry to the left sidebar and its panel to `main`.
+#
+# Optional config (all fields have defaults) — uncomment and edit as needed:
+#   pythonPath:   Python 3.12 interpreter used to run the bundled scripts
+#   pylibsDir:    directory holding jmcomic / Pillow / numpy (default: ./pylibs)
+#   downloadDir:  where the generated PDFs are saved (default: ./downloads)
+#   workspaceDir: base directory for relative image paths (default: host cwd)
+#   dataDir:      search history + local covers (default: ./data; history.json + covers/JM<id>.jpg)
+#   top:          search candidates requested from SoutuBot (1-20, default 10)
+#   minSimilarity: minimum image similarity (0-100, default 40)
+#   timeoutSec:   per-request timeout for the SoutuBot search (5-180, default 60)
+#   downloadTimeoutMs: overall PDF download timeout in milliseconds (default 900000)
+#   statusTimeoutMs: JM connectivity probe timeout in milliseconds (default 60000)
+#   coverTimeoutMs: cover download timeout in milliseconds (default 45000)
+#   historyLimit:  max retained history records (1-500, default 50)
+- insert:
+    - id: jm-image-search
+      name: '@local/dsh-jm-image-search'
+      config:
+        # 相对宿主工作目录：PDF 保存到 <工作目录>/downloads，不写死本机路径
+        downloadDir: 'downloads'

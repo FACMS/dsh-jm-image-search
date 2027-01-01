@@ -1,0 +1,14 @@
+# 运行时数据（个人查询记录 history.json、封面缓存 covers/）
+/data/
+
+# 本地下载的 PDF
+/downloads/
+
+# Python 字节码缓存
+__pycache__/
+*.pyc
+
+# Node / 系统杂项
+node_modules/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,57 @@
+{
+  "name": "@local/dsh-jm-image-search",
+  "version": "1.2.0",
+  "private": true,
+  "description": "JM image search for DeepSeek Harness: reverse-search a manga screenshot with SoutuBot, match a JMComic album by title, download it as PDF, show JM server/API/CDN connectivity, keep search history with locally saved covers, list locally downloaded PDFs, and browse it all from a left-sidebar panel.",
+  "type": "module",
+  "main": "./index.js",
+  "license": "MIT",
+  "author": "LOBOZ",
+  "keywords": [
+    "deepseek",
+    "harness",
+    "dsh",
+    "dsh-plugin",
+    "jmcomic",
+    "image-search",
+    "manga"
+  ],
+  "icon": "./icon.svg",
+  "engines": {
+    "node": ">=24.9.0",
+    "dsh": "^0.4.0-rc.2"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "scripts",
+    "pylibs",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-sidebar",
+        "@deepseek-ai/dsh-client-ui-layout"
+      ]
+    }
+  }
+}
