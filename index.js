@@ -848,7 +848,7 @@ function formatSearchResult(args, value) {
       lines.push(`- JM${album.id} | ${album.title} | ${album.author || '作者未知'} | 标题匹配 ${(album.score * 100).toFixed(1)}%`)
     }
   } else if (value.status === 'no_jm_match') {
-    lines.push('搜图有候选，但都没能在 JMComic 里匹配到足够可信的标题。')
+    lines.push('搜图有候选（可能来自 NHentai、E-Hentai、Panda 等非 JM 来源），但都没能在 JMComic 里匹配到足够可信的标题；可以点「查看来源」去原站查看。')
   } else {
     lines.push('没有搜到相似度达标的结果。')
   }
@@ -876,9 +876,9 @@ export function apply(ctx, rawConfig = {}) {
   ctx.effect(() => ctx.tools.register({
     name: 'jm_image_search',
     description: [
-      '以图搜本：上传/指定一张漫画截图，先反查 SoutuBot 得到作品标题，再在 JMComic 里按标题匹配本子编号。',
-      '返回 status（ok / no_jm_match / no_image_match）、搜图候选和 JM 匹配列表（含 id、标题、作者、标题匹配度）。',
-      '拿到编号后可调用 jm_download_pdf 下载成 PDF。',
+      '以图搜本：上传/指定一张漫画截图，先用 SoutuBot 做多源以图反查（候选可能来自 NHentai、E-Hentai、Panda、18Comic(JM)、Gelbooru、Danbooru 等站点），再把候选标题拿到 JMComic 里按标题匹配本子编号。',
+      '返回 status（ok / no_jm_match / no_image_match）、搜图候选（含来源与原文链接；非 JM 来源只用于展示和跳转原站）和 JM 匹配列表（含 id、标题、作者、标题匹配度）。',
+      '只有 JM 匹配结果能调用 jm_download_pdf 下载成 PDF；非 JM 来源（如 NHentai、E-Hentai、Booru）本插件不提供下载。',
     ].join(''),
     parameters: {
       type: 'object',
