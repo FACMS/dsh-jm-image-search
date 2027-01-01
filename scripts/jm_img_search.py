@@ -4,7 +4,8 @@
 用法：
     python jm_img_search.py <图片路径> [--top 3] [--min-similarity 40] [--timeout 30]
 
-复用自 https://github.com/hydrogen-francium/maibot_jm_plugin 的搜索与标题匹配逻辑。
+改写自 https://github.com/hydrogen-francium/maibot_jm_plugin 的搜索与标题匹配逻辑
+（MIT License，Copyright (c) 2026 hydrogen-francium；许可全文见 THIRD_PARTY_LICENSES.md）。
 """
 import argparse
 import http.cookiejar

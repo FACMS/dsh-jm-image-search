@@ -2,7 +2,7 @@
 
 把「以图搜本」页面做成 DeepSeek Harness 插件：左侧边栏多一个「以图搜本」入口，中间是搜图页面，同时给助手两个工具。
 
-图像反查（SoutuBot）与标题匹配（JMComic）来自对 `maibot_jm_plugin` 的改写脚本，本仓库把它们打包成插件并复用。
+图像反查（SoutuBot）与标题匹配（JMComic）来自对 [`maibot_jm_plugin`](https://github.com/hydrogen-francium/maibot_jm_plugin) 的改写脚本，本仓库把它们打包成插件并复用。详见文末「许可与致谢」。
 
 ## 怎么用
 
@@ -79,3 +79,9 @@
 - 宿主需要 Python 3.12（脚本依赖随包的 cp312 扩展）。面板打开时会调用 `/status` 检查环境，缺失时给出提示。
 - 查询记录存本机 `data/history.json`：不保存你上传的截图原图，只保存文件名、候选、匹配结果、封面指针与 PDF 信息。
 - 关闭插件会移除侧边栏入口、面板、路由与两个工具；已下载的 PDF、查询记录与封面文件保留。
+
+## 许可与致谢
+
+- 本仓库以 MIT License 发布，版权人为 LOBOZ，全文见 [`LICENSE`](LICENSE)。
+- 图像反查（SoutuBot）与标题匹配（JMComic）逻辑改写自 [`hydrogen-francium/maibot_jm_plugin`](https://github.com/hydrogen-francium/maibot_jm_plugin) 的 `plugin.py`（MIT License，Copyright (c) 2026 hydrogen-francium），主要见于 `scripts/jm_img_search.py`，已改造为供本 DSH 插件调用的独立脚本。
+- 上游项目的版权声明与完整 MIT 许可文本见 [`THIRD_PARTY_LICENSES.md`](THIRD_PARTY_LICENSES.md)。

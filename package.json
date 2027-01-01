@@ -38,7 +38,9 @@
     "locale/*.json",
     "docs",
     "icon.svg",
-    "README.md"
+    "README.md",
+    "LICENSE",
+    "THIRD_PARTY_LICENSES.md"
   ],
   "dsh": {
     "bundle": {
