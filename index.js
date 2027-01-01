@@ -876,7 +876,7 @@ export function apply(ctx, rawConfig = {}) {
   ctx.effect(() => ctx.tools.register({
     name: 'jm_image_search',
     description: [
-      '以图搜本：上传/指定一张漫画截图，先用 SoutuBot 做多源以图反查（候选可能来自 NHentai、E-Hentai、Panda、18Comic(JM)、Gelbooru、Danbooru 等站点），再把候选标题拿到 JMComic 里按标题匹配本子编号。',
+      '基于 SoutuBot 的以图搜本：上传/指定一张漫画截图，由第三方 SoutuBot 做多源以图反查（候选可能来自 NHentai、E-Hentai、Panda、18Comic(JM)、Gelbooru、Danbooru 等站点），本插件再把 SoutuBot 返回的候选标题拿到 JMComic 里按标题匹配本子编号。',
       '返回 status（ok / no_jm_match / no_image_match）、搜图候选（含来源与原文链接；非 JM 来源只用于展示和跳转原站）和 JM 匹配列表（含 id、标题、作者、标题匹配度）。',
       '只有 JM 匹配结果能调用 jm_download_pdf 下载成 PDF；非 JM 来源（如 NHentai、E-Hentai、Booru）本插件不提供下载。',
     ].join(''),

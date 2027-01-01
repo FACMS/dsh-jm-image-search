@@ -2,7 +2,7 @@
 #
 # One row mounts both halves: the Host half registers the `jm_image_search` and
 # `jm_download_pdf` tools plus the `/jm-image-search/api` routes, and the Client
-# half adds the "JM 以图搜本" entry to the left sidebar and its panel to `main`.
+# half adds the "SoutuBot 以图搜本" entry to the left sidebar and its panel to `main`.
 #
 # Optional config (all fields have defaults) — uncomment and edit as needed:
 #   pythonPath:   Python 3.12 interpreter used to run the bundled scripts

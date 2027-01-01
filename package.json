@@ -2,7 +2,7 @@
   "name": "@local/dsh-jm-image-search",
   "version": "1.2.0",
   "private": true,
-  "description": "JM image search for DeepSeek Harness: reverse-search a manga screenshot with SoutuBot across multiple sources (NHentai, E-Hentai, Panda, 18Comic, Booru sites and more), match a JMComic album by title, create PDFs for JM matches only, show JM server/API/CDN connectivity, keep search history with locally saved covers, list locally downloaded PDFs, and browse it all from a left-sidebar panel.",
+  "description": "SoutuBot-based image search plugin for DeepSeek Harness: the third-party SoutuBot service (soutubot.moe) powers the multi-source reverse image search (NHentai, E-Hentai, Panda, 18Comic, Booru sites and more); this plugin matches SoutuBot candidate titles against JMComic albums and creates PDFs for JM matches only, shows JM server/API/CDN connectivity, keeps search history with locally saved covers, lists locally downloaded PDFs, and presents it all in a left-sidebar panel. SoutuBot is a third-party service, not owned or operated by this project.",
   "type": "module",
   "main": "./index.js",
   "license": "MIT",
@@ -12,6 +12,7 @@
     "harness",
     "dsh",
     "dsh-plugin",
+    "soutubot",
     "jmcomic",
     "image-search",
     "manga"
